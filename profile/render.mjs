@@ -226,10 +226,10 @@ async function svgShell({ width, height, theme, usedText, defsExtra = "", body }
 </svg>`;
 }
 
-async function loadAvatarDataUri(avatarPath) {
-  const buf = await sharp(avatarPath)
-    .resize(336, 336, { fit: "cover", position: "attention" })
-    .jpeg({ quality: 90 })
+async function loadBannerDataUri(bannerPath) {
+  const buf = await sharp(bannerPath)
+    .resize(1280, 410, { fit: "cover", position: "south" })
+    .jpeg({ quality: 92 })
     .toBuffer();
   return `data:image/jpeg;base64,${buf.toString("base64")}`;
 }
@@ -319,30 +319,31 @@ function fmtDateBR(iso) {
   return `${d} ${months[Number(m) - 1] || m} ${y}`;
 }
 
-async function renderHeader(config, avatarUri, theme) {
+async function renderHeader(config, bannerUri, theme) {
   const t = THEMES[theme];
   const W = 1280;
   const H = 410;
 
-  // Left: crisp real profile photo with subtle rounded frame
-  const pX = 48;
-  const pY = 44;
-  const pSize = 322;
-
   const defsExtra = `
-    <clipPath id="avatarClip">
-      <rect x="${pX}" y="${pY}" width="${pSize}" height="${pSize}" rx="18"/>
+    <clipPath id="headerClip">
+      <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="16"/>
     </clipPath>
+    <linearGradient id="bannerScrim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090B10" stop-opacity="0.78"/>
+      <stop offset="52%" stop-color="#090B10" stop-opacity="0.48"/>
+      <stop offset="78%" stop-color="#090B10" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#090B10" stop-opacity="0.00"/>
+    </linearGradient>
   `;
 
-  // Right: crisp static 5x7 pixel font name in monochrome
+  // Left-aligned 5x7 pixel font name over the calm dark sky side of the Japanese landscape
   const name = config.headerName.toUpperCase().slice(0, 8);
   const cols = name.length * 6 - 1;
   const rows = 9;
-  const nX = 424;
-  const nY = 64;
-  const nCell = 15.5;
-  const nGap = 3.5;
+  const nX = 52;
+  const nY = 58;
+  const nCell = 15;
+  const nGap = 3.2;
   const nStep = nCell + nGap;
 
   const active = new Set();
@@ -364,22 +365,25 @@ async function renderHeader(config, avatarUri, theme) {
       const x = (nX + c * nStep).toFixed(1);
       const y = (nY + r * nStep).toFixed(1);
       if (isOn) {
-        nameSvg += `<rect x="${x}" y="${y}" width="${nCell}" height="${nCell}" rx="3" fill="${t.monoSquares[4]}"/>`;
+        nameSvg += `<rect x="${x}" y="${y}" width="${nCell}" height="${nCell}" rx="3" fill="#FAFAFA"/>`;
       } else {
-        const bgLvl = (c * 7 + r * 13) % 5 === 0 ? 1 : 0;
-        nameSvg += `<rect x="${x}" y="${y}" width="${nCell}" height="${nCell}" rx="3" fill="${t.monoSquares[bgLvl]}" opacity="0.65"/>`;
+        const bgLvl = (c * 7 + r * 13) % 5 === 0 ? 0.14 : 0.06;
+        nameSvg += `<rect x="${x}" y="${y}" width="${nCell}" height="${nCell}" rx="3" fill="#FAFAFA" opacity="${bgLvl}"/>`;
       }
     }
   }
 
   const body = `
-    <image href="${avatarUri}" x="${pX}" y="${pY}" width="${pSize}" height="${pSize}" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatarClip)"/>
-    <rect x="${pX}" y="${pY}" width="${pSize}" height="${pSize}" rx="18" fill="none" stroke="${t.border}" stroke-width="2"/>
+    <g clip-path="url(#headerClip)">
+      <image href="${bannerUri}" x="0" y="0" width="${W}" height="${H}" preserveAspectRatio="xMidYMid slice" style="image-rendering: pixelated;"/>
+      <rect x="0" y="0" width="${W}" height="${H}" fill="url(#bannerScrim)"/>
+    </g>
+    <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="16" fill="none" stroke="${t.border}" stroke-width="1.5"/>
     <g>${nameSvg}</g>
-    <text x="${nX}" y="278" font-size="18" class="title">${esc(config.role)}</text>
-    <rect x="${nX}" y="302" width="12" height="12" rx="2.5" fill="${t.sky}"/>
-    <text x="${nX + 22}" y="313" font-size="16" class="muted">${esc(config.location)}</text>
-    <text x="${nX}" y="354" font-size="13" class="muted">@${esc(config.username)}  •  github.com/${esc(config.username)}</text>
+    <text x="${nX}" y="274" font-size="18.5" font-weight="700" fill="#FAFAFA">${esc(config.role)}</text>
+    <rect x="${nX}" y="298" width="12" height="12" rx="2.5" fill="#38BDF8"/>
+    <text x="${nX + 22}" y="309" font-size="16" fill="#D4D4D8">${esc(config.location)}</text>
+    <text x="${nX}" y="352" font-size="13.5" fill="#A1A1AA">@${esc(config.username)}  •  github.com/${esc(config.username)}</text>
   `;
 
   const usedText = `${config.role} ${config.location} @${config.username} github.com/`;
@@ -774,11 +778,11 @@ async function main() {
     data = buildSampleData();
   }
 
-  const avatarUri = await loadAvatarDataUri(path.join(ROOT, config.avatar));
+  const bannerUri = await loadBannerDataUri(path.join(ROOT, config.banner));
   await fs.mkdir(CARDS_DIR, { recursive: true });
 
   for (const theme of ["light", "dark"]) {
-    await fs.writeFile(path.join(CARDS_DIR, `header-${theme}.svg`), await renderHeader(config, avatarUri, theme));
+    await fs.writeFile(path.join(CARDS_DIR, `header-${theme}.svg`), await renderHeader(config, bannerUri, theme));
     await fs.writeFile(path.join(CARDS_DIR, `about-${theme}.svg`), await renderAbout(config, theme));
     await fs.writeFile(path.join(CARDS_DIR, `stack-${theme}.svg`), await renderStack(config, theme));
     await fs.writeFile(path.join(CARDS_DIR, `stats-${theme}.svg`), await renderStats(data, theme));
