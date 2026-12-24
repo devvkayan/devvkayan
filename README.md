@@ -1,110 +1,36 @@
-# Weslley Silva
+<div align="center">
 
-**`` Full Stack Developer ``** --- **`` Eu quero o sucesso, nada mais, nada menos.``**
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img alt="WESLLEY — Desenvolvedor Full Stack • IA Generativa, Agentes & Cloud (GCP / Azure)" src="profile/cards/header-light.svg" width="100%"></picture>
 
-Me chamo Weslley Kayan Mendes da Silva, tenho 20 anos, sou residente do estado de São Paulo, na cidade de Americana. Concluí o ensino médio na escola técnica ETEC Polivalente de Americana, com o curso técnico Desenvolvimento de Sistemas, em 2022. Atualmente, estou cursando Ciência da Computação na faculdade FAM, em Americana.
+<p>
+<a href="https://www.linkedin.com/in/weslleykayanms/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg"><img alt="LinkedIn" src="profile/cards/link-1-light.svg" width="23.5%"></picture></a>
+<a href="https://github.com/devvkayan"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg"><img alt="GitHub" src="profile/cards/link-2-light.svg" width="23.5%"></picture></a>
+<a href="https://www.instagram.com/weslley.kayan/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg"><img alt="Instagram" src="profile/cards/link-3-light.svg" width="23.5%"></picture></a>
+<a href="mailto:weslleykayan888@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg"><img alt="E-mail" src="profile/cards/link-4-light.svg" width="23.5%"></picture></a>
+</p>
 
-Me desenvolvo rápido e não tenho hesitação em buscar algo quando não sei, descobrir algo novo ou pedir ajuda. Venho me capacitando todo dia para me tornar um profissional full stack. Já tenho habilidades de front-end desenvolvidas e venho desenvolvendo habilidades back-end e computação em nuvem, mais precisamente na Azure, da Microsoft.
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img alt="Sobre mim — git log" src="profile/cards/about-light.svg" width="100%"></picture>
 
- <p align="left">
-    <a href="https://github.com/devvkayan?tab=followers">
-        <img alt="Seguidores" title="Siga no GitHub" src="https://custom-icon-badges.demolab.com/github/followers/devvkayan?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github-add&label=SEGUIDORES&logoColor=white&v=2">
-    </a>
-    <a href="https://github.com/devvkayan?tab=repositories">
-        <img alt="total stars" title="Total estrelas no GitHub" src="https://custom-icon-badges.demolab.com/github/stars/devvkayan?color=55960c&style=for-the-badge&labelColor=488207&logo=star&v=3"/>
-    </a>
-    <a href="https://www.linkedin.com/in/weslleykayanms/">
-        <img alt="Linkedin" title="Siga no LInkedin" src="https://custom-icon-badges.demolab.com/badge/-blue?style=for-the-badge&logo=white-add&label=Linkedin">
-    </a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img alt="Stack de tecnologias" src="profile/cards/stack-light.svg" width="100%"></picture>
 
-   </p>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img alt="Estatísticas do GitHub" src="profile/cards/stats-light.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img alt="Linguagens mais usadas" src="profile/cards/languages-light.svg" width="49%"></picture>
+</p>
 
-   ---
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img alt="Sequência de contribuições no GitHub" src="profile/cards/streak-light.svg" width="100%"></picture>
 
-   ### Linguagens e Tecnologias
- 
-  <img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/node.js/node.js-original.svg" 
-/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-heading-light.svg"><img alt="Projetos em destaque" src="profile/cards/projects-heading-light.svg" width="100%"></picture>
 
-   <img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
+<p>
+<a href="https://github.com/devvkayan/obsidian-mcp-remote"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img alt="obsidian-mcp-remote" src="profile/cards/project-1-light.svg" width="49%"></picture></a>
+<a href="https://github.com/devvkayan/sdcd-extractor"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg"><img alt="sdcd-extractor" src="profile/cards/project-2-light.svg" width="49%"></picture></a>
+</p>
+<p>
+<a href="https://github.com/devvkayan/Gemini_PromptEnginner"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg"><img alt="Gemini_PromptEnginner" src="profile/cards/project-3-light.svg" width="49%"></picture></a>
+<a href="https://github.com/devvkayan/Automa-oDDS"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg"><img alt="Automa-oDDS" src="profile/cards/project-4-light.svg" width="49%"></picture></a>
+</p>
 
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img alt="git push origin main — Everything up-to-date" src="profile/cards/footer-light.svg" width="100%"></picture>
 
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="React"
-    title="React" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="PHP" 
-    title="PHP"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="SQL" 
-    title="SQL"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" 
-/>
-
-<br>
-<br>
-
-
+</div>

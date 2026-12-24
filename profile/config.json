@@ -1,0 +1,104 @@
+{
+  "username": "devvkayan",
+  "headerName": "WESLLEY",
+  "role": "Desenvolvedor Full Stack • IA Generativa, Agentes & Cloud (GCP / Azure)",
+  "location": "Americana, São Paulo - BR",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    {
+      "date": "hoje",
+      "message": "Desenvolvedor Full Stack — aplicações web, APIs e agentes de IA @ Suzano",
+      "head": true
+    },
+    {
+      "date": "esta semana",
+      "message": "Explorando Linux homelab, pipelines de RAG e servidores MCP self-hosted"
+    },
+    {
+      "date": "2026",
+      "message": "Ciência da Computação (3º sem. FAM) & Google Student Ambassador"
+    },
+    {
+      "date": "2024",
+      "message": "Estagiário de TI @ Suzano — portais web, MySQL, Power BI e automação industrial"
+    },
+    {
+      "date": "2022",
+      "message": "Técnico em Desenvolvimento de Sistemas @ ETEC Polivalente"
+    }
+  ],
+  "stack": [
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "React", "slug": "react" },
+    { "name": "Next.js", "slug": "nextdotjs" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "Express", "slug": "express" },
+    { "name": "Python", "slug": "python" },
+    { "name": "PHP", "slug": "php" },
+    { "name": "Laravel", "slug": "laravel" },
+    { "name": "MySQL", "slug": "mysql" },
+    { "name": "BigQuery", "slug": "googlebigquery" },
+    { "name": "GCP", "slug": "googlecloud" },
+    { "name": "Azure", "slug": "microsoftazure" },
+    { "name": "Playwright", "slug": "playwright" },
+    { "name": "Linux", "slug": "linux" },
+    { "name": "Git", "slug": "git" }
+  ],
+  "projects": [
+    {
+      "name": "obsidian-mcp-remote",
+      "url": "https://github.com/devvkayan/obsidian-mcp-remote",
+      "description": "Servidor MCP remoto em Python para conectar o Obsidian Vault ao app do Gemini via Cloudflare Tunnel e Syncthing.",
+      "language": "Python",
+      "tags": ["MCP", "Gemini", "Cloudflare"]
+    },
+    {
+      "name": "sdcd-extractor",
+      "url": "https://github.com/devvkayan/sdcd-extractor",
+      "description": "Extração automatizada de dados de documentos industriais SDCD 800xA/850M utilizando Python.",
+      "language": "Python",
+      "tags": ["Automação", "Dados", "Indústria"]
+    },
+    {
+      "name": "Gemini_PromptEnginner",
+      "url": "https://github.com/devvkayan/Gemini_PromptEnginner",
+      "description": "Estudos, experimentos e estruturas práticas de engenharia de prompts aplicadas aos modelos Gemini.",
+      "language": "Markdown",
+      "tags": ["IA Generativa", "Gemini", "Prompts"]
+    },
+    {
+      "name": "Automa-oDDS",
+      "url": "https://github.com/devvkayan/Automa-oDDS",
+      "description": "Scripts de automação para agilizar rotinas operacionais e fluxos diários de trabalho.",
+      "language": "JavaScript",
+      "tags": ["Automação", "Produtividade", "Web"]
+    }
+  ],
+  "links": [
+    {
+      "name": "LinkedIn",
+      "handle": "/in/weslleykayanms",
+      "url": "https://www.linkedin.com/in/weslleykayanms/",
+      "slug": "linkedin"
+    },
+    {
+      "name": "GitHub",
+      "handle": "@devvkayan",
+      "url": "https://github.com/devvkayan",
+      "slug": "github"
+    },
+    {
+      "name": "Instagram",
+      "handle": "@weslley.kayan",
+      "url": "https://www.instagram.com/weslley.kayan/",
+      "slug": "instagram"
+    },
+    {
+      "name": "E-mail",
+      "handle": "weslleykayan888",
+      "url": "mailto:weslleykayan888@gmail.com",
+      "slug": "gmail"
+    }
+  ]
+}
