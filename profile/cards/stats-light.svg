@@ -31,7 +31,7 @@
     
     <line x1="36" y1="66" x2="594" y2="66" stroke="#E4E4E7" stroke-width="1"/>
     <rect x="45" y="270" width="46" height="12" rx="3" fill="#9BE9A8"/><rect x="45" y="254" width="46" height="12" rx="3" fill="#9BE9A8"/><rect x="45" y="238" width="46" height="12" rx="3" fill="#40C463"/><rect x="45" y="222" width="46" height="12" rx="3" fill="#40C463"/><rect x="45" y="206" width="46" height="12" rx="3" fill="#40C463"/><rect x="45" y="190" width="46" height="12" rx="3" fill="#30A14E"/><rect x="45" y="174" width="46" height="12" rx="3" fill="#30A14E"/><rect x="45" y="158" width="46" height="12" rx="3" fill="#216E39"/><rect x="45" y="142" width="46" height="12" rx="3" fill="#216E39"/><rect x="45" y="126" width="46" height="12" rx="3" fill="#216E39"/>
-      <text x="68" y="116" font-size="16" class="title" text-anchor="middle">26</text>
+      <text x="68" y="116" font-size="16" class="title" text-anchor="middle">29</text>
       <text x="68" y="314" font-size="13" class="muted" text-anchor="middle">Commits</text>
     <rect x="157" y="270" width="46" height="12" rx="3" fill="#EBEDF0"/>
       <text x="180" y="260" font-size="16" class="title" text-anchor="middle">0</text>
@@ -42,8 +42,8 @@
     <rect x="381" y="270" width="46" height="12" rx="3" fill="#9BE9A8"/><rect x="381" y="254" width="46" height="12" rx="3" fill="#9BE9A8"/><rect x="381" y="238" width="46" height="12" rx="3" fill="#40C463"/><rect x="381" y="222" width="46" height="12" rx="3" fill="#40C463"/><rect x="381" y="206" width="46" height="12" rx="3" fill="#40C463"/>
       <text x="404" y="196" font-size="16" class="title" text-anchor="middle">5</text>
       <text x="404" y="314" font-size="13" class="muted" text-anchor="middle">Estrelas</text>
-    <rect x="493" y="270" width="46" height="12" rx="3" fill="#9BE9A8"/><rect x="493" y="254" width="46" height="12" rx="3" fill="#9BE9A8"/><rect x="493" y="238" width="46" height="12" rx="3" fill="#40C463"/><rect x="493" y="222" width="46" height="12" rx="3" fill="#40C463"/><rect x="493" y="206" width="46" height="12" rx="3" fill="#40C463"/><rect x="493" y="190" width="46" height="12" rx="3" fill="#30A14E"/><rect x="493" y="174" width="46" height="12" rx="3" fill="#30A14E"/>
-      <text x="516" y="164" font-size="16" class="title" text-anchor="middle">9</text>
+    <rect x="493" y="270" width="46" height="12" rx="3" fill="#9BE9A8"/><rect x="493" y="254" width="46" height="12" rx="3" fill="#9BE9A8"/><rect x="493" y="238" width="46" height="12" rx="3" fill="#40C463"/><rect x="493" y="222" width="46" height="12" rx="3" fill="#40C463"/><rect x="493" y="206" width="46" height="12" rx="3" fill="#40C463"/><rect x="493" y="190" width="46" height="12" rx="3" fill="#30A14E"/>
+      <text x="516" y="180" font-size="16" class="title" text-anchor="middle">8</text>
       <text x="516" y="314" font-size="13" class="muted" text-anchor="middle">Repos</text>
     
   
